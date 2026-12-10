@@ -2,7 +2,7 @@
 
 **Enlace compartido del hilo de Perplexity:**
 https://www.perplexity.ai/session/63203aac-75dc-4e2d-acac-5b3c09f3c66b
----
+
 
 ## Búsqueda 1
 - **Pregunta que hice:** : Necesito un panorama verificado y actualizado del marco normativo de la convivencia escolar en Argentina y en la provincia de Misiones, para la escuela secundaria. Por favor: (a) explicá qué establece la Ley Nacional 26.892 (promoción de la convivencia y abordaje de la conflictividad social en las instituciones educativas) y la Ley 26.061 (protección integral de los derechos de niñas, niños y adolescentes), citando artículos relevantes; (b) confirmá si siguen vigentes y si fueron modificadas; (c) buscá la normativa específica de Misiones (leyes, resoluciones del Ministerio de Educación, acuerdos de convivencia, protocolos de actuación ante situaciones de violencia o ciberacoso escolar); (d) describí qué funciones y responsabilidades le corresponden al preceptor/a en situaciones de convivencia, incluyendo cuándo y a quién debe notificar o derivar (equipo directivo, equipo de orientación, organismos de protección de derechos). Citá fuentes oficiales (infoleg, Ministerio de Educación de la Nación, Ministerio de Educación de Misiones) con enlaces.
